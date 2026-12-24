@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Router } from 'express';
 import { currentUser, requireAuth } from '../../auth/session.js';
 import { createCampaign, createCampaignSchema } from './service.js';

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Queue, type JobsOptions } from 'bullmq';
 import { env } from '../config/env.js';
 import { createRedis } from '../lib/redis.js';

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import type { Redis } from 'ioredis';
 import { windowOf } from '../lib/time.js';
 

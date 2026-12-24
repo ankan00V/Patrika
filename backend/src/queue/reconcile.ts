@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { and, asc, eq, gt } from 'drizzle-orm';
 import { db } from '../db/client.js';
 import { emails } from '../db/schema.js';

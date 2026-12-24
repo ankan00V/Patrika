@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Clock3, Loader2 } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { formatChipTime, formatDateTime } from "@/lib/format";

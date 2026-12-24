@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /** Base64 body of a File (without the data: URL prefix), for JSON upload. */
 export function fileToBase64(file: File): Promise<string> {
   return new Promise((resolve, reject) => {

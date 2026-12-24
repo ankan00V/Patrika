@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Router, type Response } from 'express';
 import crypto from 'node:crypto';
 import { z } from 'zod';

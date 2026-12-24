@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import pino from 'pino';
 import { env } from '../config/env.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Router } from 'express';
 import { env } from '../../config/env.js';
 import { requireAuth } from '../../auth/session.js';

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { windowOf, windowStart } from '../../lib/time.js';
 import type { Reservation } from '../../queue/rateLimiter.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { notifyUser } from '../modules/slack/service.js';
 import { logger } from '../lib/logger.js';
 import { windowStart } from '../lib/time.js';

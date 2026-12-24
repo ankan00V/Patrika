@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import nodemailer, { type Transporter } from 'nodemailer';
 import type { Sender } from '../../db/schema.js';
 

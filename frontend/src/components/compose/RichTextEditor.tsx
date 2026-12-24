@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";

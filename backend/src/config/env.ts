@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import 'dotenv/config';
 import { z } from 'zod';
 

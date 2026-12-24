@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { FileText, X } from "lucide-react";
 import { formatBytes } from "@/lib/format";
 

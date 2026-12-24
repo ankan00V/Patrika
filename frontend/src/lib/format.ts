@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const dateTime = new Intl.DateTimeFormat(undefined, {
   weekday: "short",
   day: "numeric",

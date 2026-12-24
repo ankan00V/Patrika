@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 "use client";
 
 import { useState, type ReactNode } from "react";

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { env } from './config/env.js';
 import { createApp, QUEUE_DASHBOARD_PATH } from './app.js';
 import { runMigrations } from './db/migrate.js';

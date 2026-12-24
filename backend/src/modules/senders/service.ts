@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { z } from 'zod';
 import { asc, sql } from 'drizzle-orm';
 import { env } from '../../config/env.js';

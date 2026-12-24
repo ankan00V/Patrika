@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Redis, type RedisOptions } from 'ioredis';
 import { env } from '../config/env.js';
 

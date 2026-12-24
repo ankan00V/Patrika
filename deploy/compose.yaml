@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Production stack: everything on one server behind Caddy (automatic HTTPS).
 #   cd deploy && cp .env.example .env   # fill it in
 #   docker compose up -d --build

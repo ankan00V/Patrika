@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { cn } from "@/lib/cn";
 
 export function Spinner({ className }: { className?: string }) {

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Client } from '@elastic/elasticsearch';
 import { env } from '../config/env.js';
 import { logger } from './logger.js';

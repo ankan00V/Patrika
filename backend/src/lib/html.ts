@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import sanitizeHtml from 'sanitize-html';
 
 /** What the compose editor can produce; everything else (scripts, iframes, handlers) is dropped. */

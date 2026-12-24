@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { eq } from 'drizzle-orm';
 import { db } from '../../db/client.js';
 import { slackConnections } from '../../db/schema.js';
